@@ -1,0 +1,8 @@
+{
+  "products": [
+    { "name": "Neelam Noor", "meaning": "Sapphire light", "colour": "Royal blue", "price": "$119", "bg": "#2B3FA0", "fg": "#FFFFFF", "img": "images/neelam-noor.jpg", "cats": ["gulistan"] },
+    { "name": "Sunehri Subah", "meaning": "Golden morning", "colour": "Golden mustard", "price": "$119", "bg": "#D9A92E", "fg": "#3A2A00", "img": "images/sunehri-subah.jpg", "cats": ["gulistan"] },
+    { "name": "Chandni Raat", "meaning": "Moonlit night", "colour": "Grey", "price": "$119", "bg": "#9A9A9F", "fg": "#1E1E22", "img": "images/chandni-raat.jpg", "cats": ["gulistan"] },
+    { "name": "Safed Zeenat", "meaning": "White adornment", "colour": "Ivory", "price": "$119", "bg": "#F1E9DA", "fg": "#4A3A2A", "img": "images/safed-zeenat.jpg", "cats": ["gulistan"] }
+  ]
+}
